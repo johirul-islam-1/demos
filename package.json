@@ -1,0 +1,10 @@
+{
+  "name": "ops-ai",
+  "private": true,
+  "scripts": {
+    "dev": "npm --workspace frontend run dev & npm --workspace backend run dev",
+    "build": "npm --workspace frontend run build && npm --workspace backend run build",
+    "typecheck": "npm --workspace frontend run typecheck && npm --workspace backend run typecheck"
+  },
+  "workspaces": ["apps/frontend", "apps/backend", "packages/shared-types"]
+}
